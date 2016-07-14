@@ -1,4 +1,4 @@
 Welcome to the link wiki!
 
-![Blog](http://sunyi.io/)
+[Blog](http://sunyi.io/)
 ***
